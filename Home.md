@@ -5,3 +5,5 @@ Testing Webhook
 And again
 
 And again
+
+Should fail as no secret set
